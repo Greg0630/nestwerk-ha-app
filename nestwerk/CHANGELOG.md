@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.21.0
+- Rezepte: Menü an jedem Rezept in der Liste – teilen (nur Link oder ganzes Rezept, gut lesbar z. B. in WhatsApp), in eine andere Sammlung verschieben, löschen
+- Einkaufsliste: Zutaten aus einem Rezept tragen „für Rezept: …“ – antippen öffnet das Rezept
+- Die älteste Rezeptsammlung lässt sich wie die Einkaufsliste nicht löschen
+
 ## 0.20.9
 - Kochmodus: Zeiten mit Brüchen („2 1/2 Min.“, „1/2 Std.“) werden richtig erkannt und als „2:30 Min.“ angezeigt
 - Kochmodus: Zutat wird auch verkürzt erkannt („Knoblauch“ → Knoblauchzehe)
