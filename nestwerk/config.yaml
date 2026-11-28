@@ -1,5 +1,5 @@
 name: FamilyBoard
-version: "0.21.0"
+version: "0.22.0"
 slug: nestwerk
 description: Familien-App für Einkaufslisten und Kalender
 arch:
@@ -11,6 +11,10 @@ boot: auto
 # SQLite sicher sichern: App während des Backups kurz anhalten.
 backup: cold
 homeassistant_api: true
+# Medien-Ordner: Fotos/PDFs für den Rezept-Import kurz dort ablegen (die KI in HA liest Anhänge nur von dort).
+map:
+  - type: media
+    read_only: false
 ports:
   8765/tcp: 8765
 ports_description:

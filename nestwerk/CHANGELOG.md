@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.22.0
+- Rezepte: neues Rezept aus Foto, PDF oder eingefügtem Text – die KI in Home Assistant (z. B. Google Gemini, „AI Task“) liest es aus und füllt das Formular
+- Fotos und PDFs lassen sich per „Teilen“ (z. B. aus WhatsApp oder der Galerie) direkt an FamilyBoard schicken
+- Die App nutzt dafür kurz den Medien-Ordner von Home Assistant (Dateien werden danach gelöscht)
+
 ## 0.21.0
 - Rezepte: Menü an jedem Rezept in der Liste – teilen (nur Link oder ganzes Rezept, gut lesbar z. B. in WhatsApp), in eine andere Sammlung verschieben, löschen
 - Einkaufsliste: Zutaten aus einem Rezept tragen „für Rezept: …“ – antippen öffnet das Rezept
