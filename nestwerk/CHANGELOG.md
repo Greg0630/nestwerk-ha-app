@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.20.9
+- Kochmodus: Zeiten mit Brüchen („2 1/2 Min.“, „1/2 Std.“) werden richtig erkannt und als „2:30 Min.“ angezeigt
+- Kochmodus: Zutat wird auch verkürzt erkannt („Knoblauch“ → Knoblauchzehe)
+- Rezept: „Zwiebel, (50 g)“ wird als „Zwiebel (50 g)“ angezeigt
+- Zurück-Taste des Handys schließt nur das oberste Fenster (z. B. vom Bearbeiten zurück ins Rezept) statt die Ansicht zu verlassen
+
 ## 0.20.8
 - Rezept-Import: Bemerkungen, Tipps und Varianten landen in den Notizen statt als Schritte; umgebrochene Schritte werden zusammengesetzt
 - Rezept: Notizen stehen unter der Zubereitung
