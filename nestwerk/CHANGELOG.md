@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.20.8
+- Rezept-Import: Bemerkungen, Tipps und Varianten landen in den Notizen statt als Schritte; umgebrochene Schritte werden zusammengesetzt
+- Rezept: Notizen stehen unter der Zubereitung
+
 ## 0.20.7
 - Benachrichtigungen: Hat das Handy sie von sich aus abgeschaltet, erscheint ein Hinweis – ein Tipp schaltet sie mit den gespeicherten Einstellungen wieder ein
 - Benachrichtigungen: Häkchen neu setzen schaltet die übrigen nicht mehr ab; bewusst ausgeschaltete Geräte melden sich nicht mehr ungefragt neu an
