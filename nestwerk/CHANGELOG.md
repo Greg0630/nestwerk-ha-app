@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.23.2
+- Rezept-Link per KI auslesen: öffnet gleich das normale Rezeptformular (wie beim Foto- oder PDF-Import) zum Prüfen und Speichern
+- KI-Import: bei Fehlern „Erneut versuchen“
+
 ## 0.23.1
 - Einkaufsliste: Eintrag gleich nach dem Eintragen abgehakt kam manchmal zurück bzw. stand nach „Rückgängig“ doppelt auf der Liste – behoben
 
