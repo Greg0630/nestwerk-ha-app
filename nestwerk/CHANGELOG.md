@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.23.0
+- Rezept-Link ohne Rezeptangaben: „Als Rezept“ ist beim Teilen trotzdem wählbar; „Mit KI auslesen“ liest das Rezept aus dem Seitentext (die KI läuft nur auf Knopfdruck). Auch im Rezeptformular nach „Auslesen“
+- KI-Import: deutlich sichtbare Hinweise während des Auslesens, danach („Von der KI ausgelesen“) und bei Fehlern
+- Rezept: Mengenangaben größer (½ besser lesbar)
+
 ## 0.22.0
 - Rezepte: neues Rezept aus Foto, PDF oder eingefügtem Text – die KI in Home Assistant (z. B. Google Gemini, „AI Task“) liest es aus und füllt das Formular
 - Fotos und PDFs lassen sich per „Teilen“ (z. B. aus WhatsApp oder der Galerie) direkt an FamilyBoard schicken
