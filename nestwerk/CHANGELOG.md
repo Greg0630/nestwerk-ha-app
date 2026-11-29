@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.24.0
+- Kalender: Termine per KI aus geteilten Fotos, Screenshots, PDFs oder Texten (z. B. Mail, Elternbrief) auslesen – mehrere gefundene Termine zum Auswählen und gemeinsam anlegen, ein Termin im normalen Formular
+- Teilen: Text lässt sich „Als Rezept“, „Als Termin“ oder „Auf Liste“ speichern; bei Fotos/PDFs fragt die App „Rezept oder Termin?“
+- Die KI läuft weiterhin nur auf Knopfdruck („Mit KI auslesen“)
+- Die Knöpfe Foto/PDF/Text im Rezeptformular entfallen – alles geht über das Teilen-Menü
+- KI überlastet: verständlicher Hinweis mit „Erneut versuchen“
+
 ## 0.23.2
 - Rezept-Link per KI auslesen: öffnet gleich das normale Rezeptformular (wie beim Foto- oder PDF-Import) zum Prüfen und Speichern
 - KI-Import: bei Fehlern „Erneut versuchen“
