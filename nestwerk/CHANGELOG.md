@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.23.1
+- Einkaufsliste: Eintrag gleich nach dem Eintragen abgehakt kam manchmal zurück bzw. stand nach „Rückgängig“ doppelt auf der Liste – behoben
+
 ## 0.23.0
 - Rezept-Link ohne Rezeptangaben: „Als Rezept“ ist beim Teilen trotzdem wählbar; „Mit KI auslesen“ liest das Rezept aus dem Seitentext (die KI läuft nur auf Knopfdruck). Auch im Rezeptformular nach „Auslesen“
 - KI-Import: deutlich sichtbare Hinweise während des Auslesens, danach („Von der KI ausgelesen“) und bei Fehlern
