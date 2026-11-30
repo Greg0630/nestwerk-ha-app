@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.28.0
+- Teilen auf eine Liste: Auswahlfeld statt langer Liste; die zuletzt gewählte Liste ist beim nächsten Teilen vorausgewählt (je Gerät)
+- Stundenplan: keine doppelte Linie mehr unter dem Titel; Schulzeit direkt unter dem Namen
+
 ## 0.27.0
 - Speichern einheitlich: großer Knopf unten in jedem Fenster („Rezept speichern“, „Termin speichern“, „Auf Liste setzen“ …) statt kleinem Haken oben; oben rechts schließt ✕
 - Beim Teilen erscheint der Knopf erst, wenn es etwas zu speichern gibt
