@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.26.0
+- Einkaufsliste lernt aus Rezepten: die KI macht aus den Zutaten einkaufbare Artikel (z. B. „2 Zehen Knoblauch, gehackt“ → „Knoblauch“) und nimmt sie in die Vorschläge auf – nach dem Speichern eines Rezepts, beim Start und wöchentlich; bisherige Rezepte beim ersten Mal
+- Nur Neues: was schon im Verlauf oder im eingebauten Wörterbuch steht, kommt nicht doppelt; gelernte Artikel stehen hinter dem Eingetragenen und bleiben, auch wenn das Rezept gelöscht wird
+- Unpassende Vorschläge über „Verlauf“ entfernen – sie werden nicht neu gelernt
+
 ## 0.25.0
 - Rezepte: Kategorien (z. B. Hauptgerichte, Suppen, Backen & Kuchen) – je Rezept eine, freiwillig; Anzeige nach Kategorien über ⋮ → „Kategorien anzeigen“ (Standard aus), bearbeiten über ⋮ → „Kategorien bearbeiten“
 - Rezepte: KI-Import ordnet gleich eine passende Kategorie zu
