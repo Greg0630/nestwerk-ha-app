@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.29.0
+- Rezepte haben einen eigenen Reiter in der Leiste (Heute · Listen · Kalender · Rezepte); unter „Listen“ stehen nur noch Listen
+- Im Reiter „Rezepte“: Sammlung wählen, „Neue Sammlung“, umbenennen, freigeben und löschen über ⋮
+- Listen und Sammlungen merken sich ihre Auswahl getrennt; Links zu Rezepten öffnen den Reiter „Rezepte“
+- Teilen: „Neue Liste …“ ohne Pluszeichen; ist „Listen“ schon offen, springt die Ansicht auf die gewählte Liste
+
 ## 0.28.0
 - Teilen auf eine Liste: Auswahlfeld statt langer Liste; die zuletzt gewählte Liste ist beim nächsten Teilen vorausgewählt (je Gerät)
 - Stundenplan: keine doppelte Linie mehr unter dem Titel; Schulzeit direkt unter dem Namen
