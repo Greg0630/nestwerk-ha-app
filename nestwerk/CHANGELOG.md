@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.25.0
+- Rezepte: Kategorien (z. B. Hauptgerichte, Suppen, Backen & Kuchen) – je Rezept eine, freiwillig; Anzeige nach Kategorien über ⋮ → „Kategorien anzeigen“ (Standard aus), bearbeiten über ⋮ → „Kategorien bearbeiten“
+- Rezepte: KI-Import ordnet gleich eine passende Kategorie zu
+- Rezepte: Suche über ⋮ → „Rezepte suchen“ – findet Titel und Zutaten, auch in anderen Rezeptsammlungen; die Treffer erscheinen direkt in der Liste
+
 ## 0.24.0
 - Kalender: Termine per KI aus geteilten Fotos, Screenshots, PDFs oder Texten (z. B. Mail, Elternbrief) auslesen – mehrere gefundene Termine zum Auswählen und gemeinsam anlegen, ein Termin im normalen Formular
 - Teilen: Text lässt sich „Als Rezept“, „Als Termin“ oder „Auf Liste“ speichern; bei Fotos/PDFs fragt die App „Rezept oder Termin?“
