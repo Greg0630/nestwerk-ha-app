@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.27.0
+- Speichern einheitlich: großer Knopf unten in jedem Fenster („Rezept speichern“, „Termin speichern“, „Auf Liste setzen“ …) statt kleinem Haken oben; oben rechts schließt ✕
+- Beim Teilen erscheint der Knopf erst, wenn es etwas zu speichern gibt
+- Eintrag bearbeiten: „Abbrechen“ entfällt (✕ oben), „Eintrag löschen“ rechts
+
 ## 0.26.0
 - Einkaufsliste lernt aus Rezepten: die KI macht aus den Zutaten einkaufbare Artikel (z. B. „2 Zehen Knoblauch, gehackt“ → „Knoblauch“) und nimmt sie in die Vorschläge auf – nach dem Speichern eines Rezepts, beim Start und wöchentlich; bisherige Rezepte beim ersten Mal
 - Nur Neues: was schon im Verlauf oder im eingebauten Wörterbuch steht, kommt nicht doppelt; gelernte Artikel stehen hinter dem Eingetragenen und bleiben, auch wenn das Rezept gelöscht wird
