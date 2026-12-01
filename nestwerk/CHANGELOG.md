@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.29.1
+- Kalender-Import per Link (.ics/webcal): ruft nur noch öffentliche Adressen ab, nicht Home Assistant oder andere Geräte im Heimnetz
+- Intern aufgeräumt (keine sichtbaren Änderungen)
+
 ## 0.29.0
 - Rezepte haben einen eigenen Reiter in der Leiste (Heute · Listen · Kalender · Rezepte); unter „Listen“ stehen nur noch Listen
 - Im Reiter „Rezepte“: Sammlung wählen, „Neue Sammlung“, umbenennen, freigeben und löschen über ⋮
