@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.0
+- Startseite: bei mehreren Listen zwischen ihnen wischen (endlos, Punkte zeigen die Position); Tippen auf den Titel springt zur Einkaufsliste, beim Zurückkehren auf die Startseite ist wieder die Einkaufsliste zu sehen
+- Listen (außer der Einkaufsliste): neue Einträge erscheinen wieder sofort, auch nach einem Wechsel von Reiter oder Liste (vorher teils erst nach dem Neuladen)
+
 ## 0.29.2
 - Verständliche Fehlermeldungen, wenn eine Datei zu groß ist, eine Anfrage nicht lesbar ist oder zu viele KI-Importe auf einmal kommen (statt „Interner Fehler“ bzw. englischem Text)
 - Intern aufgeräumt (keine sichtbaren Änderungen)
