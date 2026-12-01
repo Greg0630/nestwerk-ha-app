@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.1
+- Startseite: Wischen zwischen den Listen wieder entfernt; dort steht wie zuvor nur die Einkaufsliste
+
 ## 0.30.0
 - Startseite: bei mehreren Listen zwischen ihnen wischen (endlos, Punkte zeigen die Position); Tippen auf den Titel springt zur Einkaufsliste, beim Zurückkehren auf die Startseite ist wieder die Einkaufsliste zu sehen
 - Listen (außer der Einkaufsliste): neue Einträge erscheinen wieder sofort, auch nach einem Wechsel von Reiter oder Liste (vorher teils erst nach dem Neuladen)
