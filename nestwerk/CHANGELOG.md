@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.29.2
+- Verständliche Fehlermeldungen, wenn eine Datei zu groß ist, eine Anfrage nicht lesbar ist oder zu viele KI-Importe auf einmal kommen (statt „Interner Fehler“ bzw. englischem Text)
+- Intern aufgeräumt (keine sichtbaren Änderungen)
+
 ## 0.29.1
 - Kalender-Import per Link (.ics/webcal): ruft nur noch öffentliche Adressen ab, nicht Home Assistant oder andere Geräte im Heimnetz
 - Intern aufgeräumt (keine sichtbaren Änderungen)
