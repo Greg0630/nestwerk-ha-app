@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.8
+- Listen: keine Trennlinie mehr unter dem letzten Eintrag einer Gruppe
+
 ## 0.30.7
 - Startseite: große Tageszahl fluchtet links mit den Zahlen darunter
 
