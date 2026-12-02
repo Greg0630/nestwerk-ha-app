@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.3
+- Kalender (Monat): Ferien und mehrtägige ganztägige Termine als durchgehendes Band ohne Lücke, je Woche in fester Zeile; der Titel steht am Anfang und läuft über das ganze Band, am Monatsrand weicher Übergang
+- Kalender (Monat): Ferienband bleibt an Feiertagen durchgehend in derselben Zeile; der Feiertag steht darunter
+
 ## 0.30.2
 - Startseite: „auf der Einkaufsliste“ und „+ … weitere“ öffnen immer die Einkaufsliste, nicht die zuletzt gewählte Liste
 
