@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.4
+- Kalender (Monat): Band, das im Vormonat beginnt, zeigt seinen Titel nur einmal – nicht erneut am 1. des Monats
+
 ## 0.30.3
 - Kalender (Monat): Ferien und mehrtägige ganztägige Termine als durchgehendes Band ohne Lücke, je Woche in fester Zeile; der Titel steht am Anfang und läuft über das ganze Band, am Monatsrand weicher Übergang
 - Kalender (Monat): Ferienband bleibt an Feiertagen durchgehend in derselben Zeile; der Feiertag steht darunter
