@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.11
+- Nach mehr als 30 Minuten Pause beginnt die App wieder mit der Startseite (nicht, solange ein Fenster offen ist)
+- Erinnerungen zu Terminen der Kinder gehen zusätzlich an alle Eltern, mit „für …“ im Text
+
 ## 0.30.10
 - Einkaufsliste: kein kurz aufblitzender „Offline“-Hinweis mehr beim Start oder Aufwecken (erscheint erst, wenn die Verbindung länger als 3 Sekunden fehlt) – die Liste springt nicht mehr
 
