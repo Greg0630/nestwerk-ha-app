@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.9
+- Startseite: Einkaufsliste springt beim Öffnen nicht mehr (Termine erscheinen sofort mit dem letzten Stand statt kurz „Lädt …“)
+
 ## 0.30.8
 - Listen: keine Trennlinie mehr unter dem letzten Eintrag einer Gruppe
 
