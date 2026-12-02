@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.6
+- Trennlinien unter Fenstertiteln und Abschnitten überall einheitlich so stark wie die unter den Kategorien der Listen (z. B. Kalender, Suche, Einstellungen, Hinweise, Anmeldung); nur die Startseite bleibt kräftiger
+
 ## 0.30.5
 - Fenster: kräftige Linie unter dem Titel, nur so breit wie der Inhalt (wie auf der Startseite); beim Eintrag mehr Abstand zum ersten Feld
 - Eintrag, Termin, Rezept: Löschen als Mülleimer rechts neben „Speichern“ (gesperrt, solange gespeichert oder ausgelesen wird)
