@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.10
+- Einkaufsliste: kein kurz aufblitzender „Offline“-Hinweis mehr beim Start oder Aufwecken (erscheint erst, wenn die Verbindung länger als 3 Sekunden fehlt) – die Liste springt nicht mehr
+
 ## 0.30.9
 - Startseite: Einkaufsliste springt beim Öffnen nicht mehr (Termine erscheinen sofort mit dem letzten Stand statt kurz „Lädt …“)
 
