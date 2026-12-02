@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.5
+- Fenster: kräftige Linie unter dem Titel, nur so breit wie der Inhalt (wie auf der Startseite); beim Eintrag mehr Abstand zum ersten Feld
+- Eintrag, Termin, Rezept: Löschen als Mülleimer rechts neben „Speichern“ (gesperrt, solange gespeichert oder ausgelesen wird)
+- Rezept: ohne Trennlinien bei Zeit/Portionen; Markierung unter Zutaten/Zubereitung in Grau
+
 ## 0.30.4
 - Kalender (Monat): Band, das im Vormonat beginnt, zeigt seinen Titel nur einmal – nicht erneut am 1. des Monats
 
