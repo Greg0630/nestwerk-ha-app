@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.2
+- Startseite: „auf der Einkaufsliste“ und „+ … weitere“ öffnen immer die Einkaufsliste, nicht die zuletzt gewählte Liste
+
 ## 0.30.1
 - Startseite: Wischen zwischen den Listen wieder entfernt; dort steht wie zuvor nur die Einkaufsliste
 
