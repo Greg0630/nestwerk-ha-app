@@ -22,6 +22,17 @@ Familien-App für gemeinsame Einkaufslisten und den Familienkalender.
 4. Darunter festlegen, welche HA-Kalender angezeigt werden (z. B. Ferien als
    Band, Handball für ein Kind).
 
+## Ortsvorschläge (optional)
+
+Beim Termin schlägt das Feld „Ort“ Adressen und Orte aus Google Maps vor.
+
+1. Im selben Google-Cloud-Projekt ein Rechnungskonto verknüpfen und „Places API (New)“ aktivieren.
+2. Einen API-Schlüssel anlegen und auf „Places API (New)“ beschränken; ein Tageslimit
+   (Quotas, z. B. 500 Anfragen) verhindert Kosten.
+3. Hier unter **Konfiguration** bei `google_maps_api_key` eintragen, speichern, App neu starten.
+
+Ohne Schlüssel bleibt „Ort“ ein normales Textfeld.
+
 ## Admin-Passwort vergessen
 
 1. In HA: Einstellungen → Apps → FamilyBoard → Konfiguration.

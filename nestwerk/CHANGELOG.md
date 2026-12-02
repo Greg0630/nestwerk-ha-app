@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.12
+- Termin: Ortsvorschläge aus Google Maps (Adressen und Orte, in der Nähe zuerst). Dafür in der Konfiguration `google_maps_api_key` eintragen und die App neu starten – siehe Dokumentation.
+
 ## 0.30.11
 - Nach mehr als 30 Minuten Pause beginnt die App wieder mit der Startseite (nicht, solange ein Fenster offen ist)
 - Erinnerungen zu Terminen der Kinder gehen zusätzlich an alle Eltern, mit „für …“ im Text
