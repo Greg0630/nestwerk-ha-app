@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.7
+- Startseite: große Tageszahl fluchtet links mit den Zahlen darunter
+
 ## 0.30.6
 - Trennlinien unter Fenstertiteln und Abschnitten überall einheitlich so stark wie die unter den Kategorien der Listen (z. B. Kalender, Suche, Einstellungen, Hinweise, Anmeldung); nur die Startseite bleibt kräftiger
 
