@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.18
+- Serientermine: Wiederhol-Symbol direkt hinter dem Titel statt der Zeile „Serientermin“
+
 ## 0.30.17
 - Terminliste: Ort kürzer – bei festen Plätzen (Schule, Praxis …) nur der Name, sonst „Straße Nr, Ort“; Google Maps bekommt weiter die volle Adresse
 
