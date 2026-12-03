@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.16
+- Terminliste: Ort in eigener Zeile unter dem Titel (vorher ohne Abstand direkt hinter „Serientermin“)
+
 ## 0.30.15
 - Termine: Der Ort in der Terminliste (Startseite, Kalender) ist jetzt ein Link zu Google Maps statt des Pin-Knopfs
 - Ortsvorschläge: Orte in der Nähe kommen zuerst (kleinerer Umkreis, nach Entfernung sortiert)
