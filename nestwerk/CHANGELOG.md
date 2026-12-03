@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.21
+- Startseite: Terminkette beginnt wieder am ersten Punkt (kein Strich mehr nach oben zum Stundenplan)
+
 ## 0.30.20
 - Rezept: Unterstreichung des aktiven Reiters (Zutaten/Zubereitung) wieder schwarz
 
