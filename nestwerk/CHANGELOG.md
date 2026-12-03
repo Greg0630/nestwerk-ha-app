@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.14
+- Termine mit Ort: Pin-Knopf auf der Startseite und in der Terminliste im Kalender öffnet den Ort in Google Maps; im Termin selbst „In Google Maps öffnen“ unter dem Ort
+
 ## 0.30.13
 - Termin: Ortsvorschläge erscheinen über dem Feld, wenn es an der Tastatur hängt (vorher von der Tastatur verdeckt)
 
