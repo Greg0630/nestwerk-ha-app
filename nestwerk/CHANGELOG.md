@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.19
+- Ort kurz: auch Adressen in Österreich/Schweiz (ohne Land und PLZ), „Hauptstr.“ als Straße, „Sportplatz Nord“ als Name
+- Serien-Symbol: bricht nicht allein um, nicht bei Geburtstagen, Vorlesen sagt „Serientermin“
+- Suche zeigt den vollen Ort
+
 ## 0.30.18
 - Serientermine: Wiederhol-Symbol direkt hinter dem Titel statt der Zeile „Serientermin“
 
