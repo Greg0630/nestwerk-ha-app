@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.20
+- Rezept: Unterstreichung des aktiven Reiters (Zutaten/Zubereitung) wieder schwarz
+
 ## 0.30.19
 - Ort kurz: auch Adressen in Österreich/Schweiz (ohne Land und PLZ), „Hauptstr.“ als Straße, „Sportplatz Nord“ als Name
 - Serien-Symbol: bricht nicht allein um, nicht bei Geburtstagen, Vorlesen sagt „Serientermin“
