@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.17
+- Terminliste: Ort kürzer – bei festen Plätzen (Schule, Praxis …) nur der Name, sonst „Straße Nr, Ort“; Google Maps bekommt weiter die volle Adresse
+
 ## 0.30.16
 - Terminliste: Ort in eigener Zeile unter dem Titel (vorher ohne Abstand direkt hinter „Serientermin“)
 
