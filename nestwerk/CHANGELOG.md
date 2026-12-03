@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.15
+- Termine: Der Ort in der Terminliste (Startseite, Kalender) ist jetzt ein Link zu Google Maps statt des Pin-Knopfs
+- Ortsvorschläge: Orte in der Nähe kommen zuerst (kleinerer Umkreis, nach Entfernung sortiert)
+
 ## 0.30.14
 - Termine mit Ort: Pin-Knopf auf der Startseite und in der Terminliste im Kalender öffnet den Ort in Google Maps; im Termin selbst „In Google Maps öffnen“ unter dem Ort
 
