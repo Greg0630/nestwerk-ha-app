@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.30.22
+- Kalender: HA-Kalender lassen sich jetzt in den Familienkalender **kopieren** (Ich → Kalender → „kopieren – für …“), z. B. Handball. Einmal am Tag abgeglichen: neue Spiele angelegt, verlegte angepasst (Notiz bleibt), abgesagte künftige gelöscht – nichts doppelt; in der App gelöschte Spiele kommen nicht wieder
+- Handball: Ort ohne Hallen-Nr. und „(neu)“, als „Halle, Straße, Ort“ – mit Link zu Google Maps
+- Rezept teilen: bis zu 5 Bilder auf einmal (z. B. Screenshots eines langen Rezepts), die KI liest sie zusammen
+- Teilen von Fotos: Absturz nach „Rezept oder Termin?“ behoben
+- Rezept per KI: gesperrte Seiten (z. B. REWE) mit klarer Meldung und Tipp; Fehlerkarte nicht mehr abgeschnitten, „Erneut versuchen“ nur, wo es hilft
+
 ## 0.30.21
 - Startseite: Terminkette beginnt wieder am ersten Punkt (kein Strich mehr nach oben zum Stundenplan)
 
