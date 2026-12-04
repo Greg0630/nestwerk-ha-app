@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.27
+- Neues App-Symbol in den App-Farben: Familie ganz in Weiß auf Koralle
+
 ## 0.30.26
 - Fenster mit Tastatur: rückt sofort an die richtige Stelle – Hintergrund verschiebt sich nicht mehr, Fenster springt nicht zurück
 - Hohe Fenster (Termin mit „Weitere Angaben“, Rezept bearbeiten): sichtbarer Titel bleibt an seinem Platz statt an die Tastatur zu springen
