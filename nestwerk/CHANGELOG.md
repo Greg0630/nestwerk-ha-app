@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.26
+- Fenster mit Tastatur: rückt sofort an die richtige Stelle – Hintergrund verschiebt sich nicht mehr, Fenster springt nicht zurück
+- Hohe Fenster (Termin mit „Weitere Angaben“, Rezept bearbeiten): sichtbarer Titel bleibt an seinem Platz statt an die Tastatur zu springen
+
 ## 0.30.25
 - Listen/Sammlungen: Fenster „Wer sieht …?“ mit Abstand zwischen Titel und Personen
 - Fenster mit Tastatur: bleibt stehen, solange das Feld sichtbar ist (kein Springen mehr); würde die Tastatur das Feld verdecken, rückt das Fenster nur so weit wie nötig hoch – erst wenn kein Platz ist, dockt das Feld wie bisher an
