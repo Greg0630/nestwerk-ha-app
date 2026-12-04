@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.23
+- Termin: Beginn und Ende per eigenem Drehrad im App-Design statt der Android-Uhrzeitauswahl – endlos drehbar, Minuten in 5er-Schritten
+- Fenster: Wischen in einem darüber geöffneten Fenster (z. B. Bildausschnitt) zieht das Fenster darunter nicht mehr mit
+
 ## 0.30.22
 - Kalender: HA-Kalender lassen sich jetzt in den Familienkalender **kopieren** (Ich → Kalender → „kopieren – für …“), z. B. Handball. Einmal am Tag abgeglichen: neue Spiele angelegt, verlegte angepasst (Notiz bleibt), abgesagte künftige gelöscht – nichts doppelt; in der App gelöschte Spiele kommen nicht wieder
 - Handball: Ort ohne Hallen-Nr. und „(neu)“, als „Halle, Straße, Ort“ – mit Link zu Google Maps
