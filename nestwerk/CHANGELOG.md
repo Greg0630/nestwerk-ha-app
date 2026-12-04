@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.24
+- Termin bearbeiten: ✕ im Uhrzeit-Fenster schließt nur dieses (vorher wurde der Termin gespeichert und geschlossen)
+- Fenster nie übereinander: Öffnet sich ein Fenster über einem anderen (Uhrzeit, Rückfrage, Bildausschnitt), gleitet das untere weg und kommt beim Schließen zurück
+- Uhrzeit-Drehrad: springt nicht mehr beim Einrasten, lässt sich nicht seitlich verschieben, kein blaues Markieren
+
 ## 0.30.23
 - Termin: Beginn und Ende per eigenem Drehrad im App-Design statt der Android-Uhrzeitauswahl – endlos drehbar, Minuten in 5er-Schritten
 - Fenster: Wischen in einem darüber geöffneten Fenster (z. B. Bildausschnitt) zieht das Fenster darunter nicht mehr mit
