@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.30.25
+- Listen/Sammlungen: Fenster „Wer sieht …?“ mit Abstand zwischen Titel und Personen
+- Fenster mit Tastatur: bleibt stehen, solange das Feld sichtbar ist (kein Springen mehr); würde die Tastatur das Feld verdecken, rückt das Fenster nur so weit wie nötig hoch – erst wenn kein Platz ist, dockt das Feld wie bisher an
+- Eintrag bearbeiten: Bestätigungstaste der Tastatur schließt nur die Tastatur, gespeichert wird mit „Speichern“
+- ✕ im Textfeld bewegt sich beim Verschieben des Fensters mit
+
 ## 0.30.24
 - Termin bearbeiten: ✕ im Uhrzeit-Fenster schließt nur dieses (vorher wurde der Termin gespeichert und geschlossen)
 - Fenster nie übereinander: Öffnet sich ein Fenster über einem anderen (Uhrzeit, Rückfrage, Bildausschnitt), gleitet das untere weg und kommt beim Schließen zurück
