@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.28
+- Fenster mit Tastatur: gleitet beim Öffnen und Schließen der Tastatur weich hoch und zurück statt zu springen
+
 ## 0.30.27
 - Neues App-Symbol in den App-Farben: Familie ganz in Weiß auf Koralle
 
