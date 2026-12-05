@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.30.30
+- Kalender: springt nach Mitternacht auf den neuen Tag; eine entfernte Person im Filter blendet nicht mehr alle Termine aus
+- Termin: Beginn verschieben behält die Dauer
+- Fenster: Fokus kehrt nach „Weiter bearbeiten“ zurück; doppeltes Absenden legt nichts doppelt an
+- Liste teilen: wird das Teilen verweigert, wird die Liste in die Zwischenablage kopiert
+- Kleinere Korrekturen bei Fehlermeldungen, Uhrzeitwahl, Ort und Profilfoto
+
 ## 0.30.29
 - Fenster mit Tastatur: rückt wieder sofort an seine Stelle statt zu gleiten (das Gleiten sprang manchmal nach)
 
