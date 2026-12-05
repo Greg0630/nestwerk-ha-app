@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.29
+- Fenster mit Tastatur: rückt wieder sofort an seine Stelle statt zu gleiten (das Gleiten sprang manchmal nach)
+
 ## 0.30.28
 - Fenster mit Tastatur: gleitet beim Öffnen und Schließen der Tastatur weich hoch und zurück statt zu springen
 
