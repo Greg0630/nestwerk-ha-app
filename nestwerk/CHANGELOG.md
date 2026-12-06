@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.32
+- Server abgesichert: Weiterleitungs-Angaben gelten nur noch vom Tunnel, das Protokoll enthält keine Anmelde-Codes oder Push-Adressen mehr
+- Ortssuche: ungewöhnliche Anfragen führen nicht mehr zu einem Fehler
+
 ## 0.30.31
 - Ist am Handy „Animationen reduzieren“ eingestellt, öffnen sich Fenster und Seiten ohne Bewegung
 - Nach „Vorschläge aufräumen“ werden nur die Vorschläge neu geladen statt der ganzen Liste
