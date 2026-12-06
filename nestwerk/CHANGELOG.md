@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.33
+- Termin anlegen/bearbeiten: Hinweis, wenn eine Person zur gleichen Zeit schon einen Termin hat (Speichern bleibt möglich)
+
 ## 0.30.32
 - Server abgesichert: Weiterleitungs-Angaben gelten nur noch vom Tunnel, das Protokoll enthält keine Anmelde-Codes oder Push-Adressen mehr
 - Ortssuche: ungewöhnliche Anfragen führen nicht mehr zu einem Fehler
