@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.31
+- Ist am Handy „Animationen reduzieren“ eingestellt, öffnen sich Fenster und Seiten ohne Bewegung
+- Nach „Vorschläge aufräumen“ werden nur die Vorschläge neu geladen statt der ganzen Liste
+- Teilen: Vorauswahl von Liste und Rezeptbuch zuverlässiger
+
 ## 0.30.30
 - Kalender: springt nach Mitternacht auf den neuen Tag; eine entfernte Person im Filter blendet nicht mehr alle Termine aus
 - Termin: Beginn verschieben behält die Dauer
