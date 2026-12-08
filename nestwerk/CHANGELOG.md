@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.38
+- „Ich“ (nur Admin): neuer Abschnitt „KI“ mit Links zu Ausgaben, Budgets und API-Schlüssel bei Google
+
 ## 0.30.37
 - KI (Frag die KI, Rezept- und Termin-Import): Ist Google gerade überlastet, versucht die App es nach kurzer Pause selbst noch zweimal
 
