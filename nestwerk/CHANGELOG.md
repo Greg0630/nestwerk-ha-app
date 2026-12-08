@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.37
+- KI (Frag die KI, Rezept- und Termin-Import): Ist Google gerade überlastet, versucht die App es nach kurzer Pause selbst noch zweimal
+
 ## 0.30.36
 - „Frag die KI“: Hinweis unter dem Einleitungstext entfernt
 
