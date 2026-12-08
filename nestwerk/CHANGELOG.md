@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.34
+- Neu auf „Heute“: „Frag die KI“ (Funkeln-Symbol) – Fragen zu Terminen, Listen, Rezepten und Stundenplan an die KI in Home Assistant; sie antwortet nur und schaltet nichts
+
 ## 0.30.33
 - Termin anlegen/bearbeiten: Hinweis, wenn eine Person zur gleichen Zeit schon einen Termin hat (Speichern bleibt möglich)
 
