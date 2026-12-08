@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.30.35
+- „Frag die KI“: Fenster steht fest, der Chat scrollt – beim Schreiben bleiben die letzten Nachrichten sichtbar
+- Fragen auch per Sprache (Mikrofon)
+- Fragen wie „Was kaufe ich am häufigsten?“ – die KI kennt, wie oft etwas eingetragen wurde
+- Kürzerer Einleitungstext, etwas mehr Abstand zwischen KI-Knopf und Profilbild
+
 ## 0.30.34
 - Neu auf „Heute“: „Frag die KI“ (Funkeln-Symbol) – Fragen zu Terminen, Listen, Rezepten und Stundenplan an die KI in Home Assistant; sie antwortet nur und schaltet nichts
 
