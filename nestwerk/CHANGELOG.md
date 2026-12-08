@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.36
+- „Frag die KI“: Hinweis unter dem Einleitungstext entfernt
+
 ## 0.30.35
 - „Frag die KI“: Fenster steht fest, der Chat scrollt – beim Schreiben bleiben die letzten Nachrichten sichtbar
 - Fragen auch per Sprache (Mikrofon)
