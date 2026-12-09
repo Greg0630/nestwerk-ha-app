@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.41
+- Rezepte: Das ⋮-Menü sitzt jetzt oben rechts im Rezept (statt des Stifts) und enthält zusätzlich „Rezept bearbeiten“; in der Rezeptliste entfallen die ⋮ je Rezept
+
 ## 0.30.40
 - „Frag die KI“: kürzerer Einleitungstext in einer Zeile
 - „Ich“ (nur Admin): unter „KI“ neuer Link „Modell ändern“ zur Gemini-Einstellung in Home Assistant
