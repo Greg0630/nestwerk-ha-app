@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.39
+- „Frag die KI“ beantwortet jetzt nur noch allgemeine Fragen (Wissen, Kochideen, Hausaufgaben) – Termine, Listen und andere Familiendaten gehen nicht mehr an die KI
+
 ## 0.30.38
 - „Ich“ (nur Admin): neuer Abschnitt „KI“ mit Links zu Ausgaben, Budgets und API-Schlüssel bei Google
 
