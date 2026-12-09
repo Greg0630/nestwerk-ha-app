@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.30.40
+- „Frag die KI“: kürzerer Einleitungstext in einer Zeile
+- „Ich“ (nur Admin): unter „KI“ neuer Link „Modell ändern“ zur Gemini-Einstellung in Home Assistant
+- Löschknopf ✕ steht jetzt mittig auf der ersten Textzeile (z. B. bei „Frag die KI“)
+- Einkaufsliste: Beim Zurückkehren in die App blitzt der Hinweis „Offline“/„nicht erreichbar“ nicht mehr kurz auf
+
 ## 0.30.39
 - „Frag die KI“ beantwortet jetzt nur noch allgemeine Fragen (Wissen, Kochideen, Hausaufgaben) – Termine, Listen und andere Familiendaten gehen nicht mehr an die KI
 
