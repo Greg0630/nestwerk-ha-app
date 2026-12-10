@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.30.42
+- Rezepte: Link zur Webseite steht jetzt im ⋮-Menü („Webseite öffnen“) statt im Rezept
+- Rezepte: feine Kreise statt Kästchen zum Auswählen der Zutaten; umgerechnete Mengen sind orange markiert
+- Rezepte: Zeilen wie „Für die Soße:“ werden als Zwischenüberschrift angezeigt
+- Rezepte: In der Zubereitung stehen Mengen fett, Zeitangaben lassen sich als Timer antippen (Ton und Mitteilung wie im Kochmodus)
+- Rezepte: Reiter Zutaten/Zubereitung bleiben beim Scrollen stehen und sitzen näher; Linie so dünn wie unter dem Titel
+
 ## 0.30.41
 - Rezepte: Das ⋮-Menü sitzt jetzt oben rechts im Rezept (statt des Stifts) und enthält zusätzlich „Rezept bearbeiten“; in der Rezeptliste entfallen die ⋮ je Rezept
 
