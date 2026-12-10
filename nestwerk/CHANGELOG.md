@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.30.43
+- Rezepte: Beim Einlesen aus einem Link wird das Bild vom Essen übernommen (aus den Rezeptangaben bzw. dem Vorschaubild der Seite, sonst wählt die KI eins aus)
+- Rezepte: Im Formular lässt sich das Bild entfernen, ein eigenes Foto hinzufügen oder austauschen (Kamera oder Galerie)
+- Rezepte: Bilder werden verkleinert in der App gespeichert und erscheinen in der Rezeptliste
+- Rezepte: Timer in der Zubereitung stehen auf gleicher Höhe wie der Text und zeigen „2:30 Min.“ statt „2 1/2 Min.“ (wie im Kochmodus)
+
 ## 0.30.42
 - Rezepte: Link zur Webseite steht jetzt im ⋮-Menü („Webseite öffnen“) statt im Rezept
 - Rezepte: feine Kreise statt Kästchen zum Auswählen der Zutaten; umgerechnete Mengen sind orange markiert
