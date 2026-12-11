@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.44
+- Rezepte: Ein geteiltes Rezept mit Bild ließ sich im Teilen-Dialog nicht speichern („Bild: JPEG bis 300 KB erwartet“) – das Bild wird jetzt auch dort verkleinert; ein unlesbares Bild verhindert das Speichern nicht mehr
+
 ## 0.30.43
 - Rezepte: Beim Einlesen aus einem Link wird das Bild vom Essen übernommen (aus den Rezeptangaben bzw. dem Vorschaubild der Seite, sonst wählt die KI eins aus)
 - Rezepte: Im Formular lässt sich das Bild entfernen, ein eigenes Foto hinzufügen oder austauschen (Kamera oder Galerie)
