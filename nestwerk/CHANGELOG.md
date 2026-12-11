@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.45
+- Rezepte: Keine Timer mehr in der Zubereitung – Zeitangaben sind wieder normaler Text (Timer gibt es weiter im Kochmodus)
+- Rezepte: Zeitangaben mit Bruch erscheinen einheitlich im Uhrzeit-Format, z. B. „2 1/2 Min.“ → „02:30 Min.“, „1–1,5 Std.“ → „01:00–01:30 Std.“ (auch bei den Timern im Kochmodus)
+
 ## 0.30.44
 - Rezepte: Ein geteiltes Rezept mit Bild ließ sich im Teilen-Dialog nicht speichern („Bild: JPEG bis 300 KB erwartet“) – das Bild wird jetzt auch dort verkleinert; ein unlesbares Bild verhindert das Speichern nicht mehr
 
