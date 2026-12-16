@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.46
+- Home Assistant: FamilyBoard hat jetzt ein eigenes App-Icon in der App-Übersicht
+
 ## 0.30.45
 - Rezepte: Keine Timer mehr in der Zubereitung – Zeitangaben sind wieder normaler Text (Timer gibt es weiter im Kochmodus)
 - Rezepte: Zeitangaben mit Bruch erscheinen einheitlich im Uhrzeit-Format, z. B. „2 1/2 Min.“ → „02:30 Min.“, „1–1,5 Std.“ → „01:00–01:30 Std.“ (auch bei den Timern im Kochmodus)
