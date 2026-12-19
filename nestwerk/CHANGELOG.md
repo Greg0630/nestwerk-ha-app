@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.47
+- Frag die KI: Aktuelle Antworten (Nachrichten, Wetter, Öffnungszeiten …) per Google-Suche, wenn in Home Assistant der Gesprächs-Agent „FamilyBoard KI“ (Google Gemini, Google-Suche an, ohne KI-Tools) eingerichtet ist – sonst wie bisher ohne Suche
+
 ## 0.30.46
 - Home Assistant: FamilyBoard hat jetzt ein eigenes App-Icon in der App-Übersicht
 
