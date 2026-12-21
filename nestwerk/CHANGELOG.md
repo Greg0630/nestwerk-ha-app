@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.48
+- Rezepte: Beim Einlesen aus einem Link wird die Kategorie automatisch gewählt – aus den Angaben der Webseite (z. B. „Dessert“), sonst wählt die KI; auch beim Speichern aus dem Teilen-Dialog
+- Rezepte: Passt keine Kategorie, schlägt die KI im Formular eine neue vor (z. B. „🥘 Aufläufe“) – „Anlegen“ legt sie an und wählt sie
+
 ## 0.30.47
 - Frag die KI: Aktuelle Antworten (Nachrichten, Wetter, Öffnungszeiten …) per Google-Suche, wenn in Home Assistant der Gesprächs-Agent „FamilyBoard KI“ (Google Gemini, Google-Suche an, ohne KI-Tools) eingerichtet ist – sonst wie bisher ohne Suche
 
