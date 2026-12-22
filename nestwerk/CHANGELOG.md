@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.49
+- Wandtablet: Unter „Ich“ kann der Admin einen Lese-Schlüssel für die App „Wallpanel“ erzeugen, erneuern und sperren. Damit zeigt das Wandtablet Termine, Personen und Stundenplan – nur lesend und nur im Heimnetz
+
 ## 0.30.48
 - Rezepte: Beim Einlesen aus einem Link wird die Kategorie automatisch gewählt – aus den Angaben der Webseite (z. B. „Dessert“), sonst wählt die KI; auch beim Speichern aus dem Teilen-Dialog
 - Rezepte: Passt keine Kategorie, schlägt die KI im Formular eine neue vor (z. B. „🥘 Aufläufe“) – „Anlegen“ legt sie an und wählt sie
