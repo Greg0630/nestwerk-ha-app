@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.50
+- Listen: Gelöschte Einträge lassen sich 5 Sekunden lang mit „Rückgängig“ zurückholen – mit Notiz und Anhängen
+- Listen: Der Hinweis „… steht schon drauf“ erscheint jetzt direkt über dem Eingabefeld; „Trotzdem hinzufügen“ lässt sich antippen und die Liste springt nicht mehr
+- Listen: Kästchen zum Abhaken sind leichter zu treffen (größere Tippfläche, gleiches Aussehen)
+
 ## 0.30.49
 - Wandtablet: Unter „Ich“ kann der Admin einen Lese-Schlüssel für die App „Wallpanel“ erzeugen, erneuern und sperren. Damit zeigt das Wandtablet Termine, Personen und Stundenplan – nur lesend und nur im Heimnetz
 
