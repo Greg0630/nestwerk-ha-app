@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.51
+- Listen: „Rückgängig“ nach dem Löschen bleibt stehen, auch wenn man gleich etwas anderes einträgt
+
 ## 0.30.50
 - Listen: Gelöschte Einträge lassen sich 5 Sekunden lang mit „Rückgängig“ zurückholen – mit Notiz und Anhängen
 - Listen: Der Hinweis „… steht schon drauf“ erscheint jetzt direkt über dem Eingabefeld; „Trotzdem hinzufügen“ lässt sich antippen und die Liste springt nicht mehr
