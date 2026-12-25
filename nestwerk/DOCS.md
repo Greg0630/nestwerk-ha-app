@@ -39,6 +39,7 @@ Ohne Schlüssel bleibt „Ort“ ein normales Textfeld.
 2. Bei `admin_password_reset` ein neues Passwort eintragen (mind. 8 Zeichen), speichern, App neu starten.
 3. Mit dem neuen Passwort anmelden; alle bisherigen Admin-Sitzungen sind abgemeldet.
 4. Das Feld wieder leeren und speichern – solange es gefüllt ist, zeigt die App einen Hinweis.
+   Derselbe Wert gilt nur einmal; um ihn noch einmal zu verwenden, das Feld erst leeren und die App neu starten.
 
 ## Zugriff von außen
 

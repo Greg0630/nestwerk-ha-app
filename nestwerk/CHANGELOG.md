@@ -1,5 +1,16 @@
 # Änderungen
 
+## 0.30.61
+
+- Am PC: Im Kalender blättern ←/→ durch die Monate, Escape schließt das Menü. Tab bleibt im offenen Fenster, danach geht es an der alten Stelle weiter.
+- Am PC: In der Einkaufsliste erreicht Tab die Menge und die Vorschläge, ohne dass das Feld zugeht; Escape schließt es. Ortsvorschläge lassen sich mit ↑/↓ und Enter wählen, das Uhrzeit-Rad zählt jeden Tastendruck.
+- Zoomen mit zwei Fingern blättert nicht mehr im Monat, seitliches Wischen zieht kein Fenster mehr nach unten.
+- Farben werden mit ihrem Namen vorgelesen.
+- Benutzernamen mit Umlaut: groß/klein ist beim Anmelden egal.
+- Notfall-Passwort: Bleibt das Feld gefüllt, setzt ein Neustart ein inzwischen geändertes Passwort nicht mehr zurück.
+- Login-Sperre zählt bei IPv6 den ganzen Anschluss. Ein eigenes Profilbild bleibt, wenn Home Assistant die Person erst später zuordnet. Die App beendet sich schneller.
+- Datenschutzseite ergänzt (KI, Ortssuche, Mitteilungen, Schriften, Cloudflare).
+
 ## 0.30.60
 
 - Einkaufsliste: Ein angefangener Eintrag behält beim Danebentippen seine Menge, eine Notiz wie „500 g“ bleibt beim Ändern der Menge stehen, und Fotos lassen sich anhängen, sobald der Eintrag übertragen ist
