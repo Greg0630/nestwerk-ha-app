@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.30.60
+
+- Einkaufsliste: Ein angefangener Eintrag behält beim Danebentippen seine Menge, eine Notiz wie „500 g“ bleibt beim Ändern der Menge stehen, und Fotos lassen sich anhängen, sobald der Eintrag übertragen ist
+- Vorschläge: Entferntes bleibt weg, bis man es neu einträgt; „Vorschläge aufräumen“ zeigt alle Einträge
+- Fehlermeldungen in Listen nennen den Eintrag, bleiben sichtbar und lassen sich schließen; der Offline-Hinweis nennt auch den Tag
+- Nach „Keine Verbindung“ geht es von selbst weiter, sobald wieder Netz da ist
+- Teilen: Hinweis, wenn es mehr als 5 Dateien sind; Links mit Klammern oder „Www.“ funktionieren
+- Durchsichtige Bilder werden weiß statt schwarz hinterlegt
+- Weitere kleine Fehler bei Profil, Mitteilungen und „Frag die KI“ behoben
+
 ## 0.30.59
 
 - Rezepte einlesen: Sonderzeichen und Umlaute alter Seiten, Zeit, Portionen, Titel und Schritte werden zuverlässiger erkannt.
