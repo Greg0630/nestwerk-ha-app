@@ -1,5 +1,8 @@
 # Änderungen
 
+## 0.30.52
+- „Frag die KI“: Beim Öffnen ist das Eingabefeld gleich aktiv und die Tastatur geht auf
+
 ## 0.30.51
 - Listen: „Rückgängig“ nach dem Löschen bleibt stehen, auch wenn man gleich etwas anderes einträgt
 
