@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.30.57
+- Listen: Einträge und Abhaken gehen bei Netzabbruch oder Serverstart nicht mehr verloren; „Rückgängig“ gleich nach dem Eintragen löscht oder verdoppelt nichts mehr
+- Listen: Bei zwei gleichen Einträgen trifft Abhaken den richtigen; wer ausgetragen wird, sieht die Liste sofort nicht mehr
+- Abmelden: Ohne Netz kommt ein Hinweis statt nur scheinbar abzumelden; noch nicht übertragene Änderungen werden vorher genannt
+- Anmelden: Eine andere Person sieht nicht mehr kurz die Listen der vorigen; ein Serverfehler beim Start führt nicht mehr zur Anmeldeseite
+- Mitteilungen: enden mit der Anmeldung des Geräts und gehen nach erneutem Anmelden derselben Person von selbst wieder an
+- Rezepte: Eine von der KI vorgeschlagene Kategorie überschreibt keine anderen mehr
+
 ## 0.30.56
 - Kalender übernehmen: Beendete Kurse laufen nicht endlos weiter, ausgefallene und einzeln geänderte Termine bleiben richtig, umgestellte Termine brechen die Übernahme nicht mehr ab
 - Kalender übernehmen: Nach Änderung von Kalender oder Spitznamen ist eine neue Vorschau nötig; große .ics-Dateien brechen nicht mehr nach 20 Sekunden ab
