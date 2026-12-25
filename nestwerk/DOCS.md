@@ -42,7 +42,7 @@ Ohne Schlüssel bleibt „Ort“ ein normales Textfeld.
 
 ## Zugriff von außen
 
-Cloudflare Tunnel: `familie.pibuddy.de` → `http://192.168.178.99:8765`.
+Cloudflare Tunnel: `<deine-domain>` → `http://<IP-von-Home-Assistant>:8765`.
 
 ## Daten
 

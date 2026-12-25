@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.53
+- Kalender: Einzeln geänderte Termine einer aus Home Assistant übernommenen Serie werden bei der automatischen Übernahme nicht mehr gelöscht
+- Kalender: Lässt sich die Wiederholung eines Termins nicht laden, bleibt sie beim Speichern unverändert
+- Anleitung: Platzhalter statt fester Adressen
+
 ## 0.30.52
 - „Frag die KI“: Beim Öffnen ist das Eingabefeld gleich aktiv und die Tastatur geht auf
 
