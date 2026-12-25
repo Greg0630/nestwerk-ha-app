@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.30.56
+- Kalender übernehmen: Beendete Kurse laufen nicht endlos weiter, ausgefallene und einzeln geänderte Termine bleiben richtig, umgestellte Termine brechen die Übernahme nicht mehr ab
+- Kalender übernehmen: Nach Änderung von Kalender oder Spitznamen ist eine neue Vorschau nötig; große .ics-Dateien brechen nicht mehr nach 20 Sekunden ab
+- Termine per KI: Hinweis, wenn Text oder Terminliste zu lang ist; Geburtstage werden auf Nachfrage jährlich angelegt; angepasste Termine stehen richtig in der Liste
+- Rezepte: Mehr Webseiten werden erkannt, der Titel kommt aus dem Rezept; der Kochmodus findet Zutaten wie „große Zwiebeln“, Ei und Öl
+- Benachrichtigungen: Das erste Häkchen auf einem neuen Gerät schaltet auf den anderen Geräten nichts mehr ab
+- Startseite: „–“ statt „0 Termine heute“, wenn der Kalender nicht geladen ist
+
 ## 0.30.55
 - Anmeldung: Nach einer neuen PIN oder einem neuen Passwort ist die Sperre sofort aufgehoben; Fehlversuche von Fremden füllen den Speicher nicht mehr
 - Kalender: „Bis“ wandert mit, wenn man bei ganztägigen Terminen „Von“ ändert; „morgen“ im Stundenplan stimmt auch beim Blättern
