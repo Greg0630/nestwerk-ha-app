@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.30.54
+- Kalender: Mehrtägige Termine mit Uhrzeit stehen an jedem Tag und behalten beim Speichern ihr Ende
+- Kalender: Umstellen auf „ganztägig“ und zurück klappt; verlegt man eine Serie auf einen anderen Wochentag, wandern die Wiederholungen mit
+- Google-Störung oder kein Netz: Der letzte Stand der Termine bleibt sichtbar (auch am nächsten Tag), Erinnerungen laufen weiter
+- Listen: Kategorien, die jemand anderes gerade angelegt hat, bleiben beim Speichern erhalten; ein geleerter Name löscht keine Kategorie mehr
+- Listen: Das Bearbeiten-Fenster bleibt offen, während der Eintrag übertragen wird; offline Eingetragenes wird für alle Listen nachgesendet
+- Teilen: Lange Texte werden für die Liste sichtbar gekürzt statt verworfen, die KI bekommt den ganzen Text
+- Rezepte: „500 Gramm“ und „1.000 g“ kommen richtig auf die Einkaufsliste; Schließen mit ungespeicherten Änderungen fragt nach
+
 ## 0.30.53
 - Kalender: Einzeln geänderte Termine einer aus Home Assistant übernommenen Serie werden bei der automatischen Übernahme nicht mehr gelöscht
 - Kalender: Lässt sich die Wiederholung eines Termins nicht laden, bleibt sie beim Speichern unverändert
