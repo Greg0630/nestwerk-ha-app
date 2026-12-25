@@ -1,5 +1,16 @@
 # Änderungen
 
+## 0.30.59
+
+- Rezepte einlesen: Sonderzeichen und Umlaute alter Seiten, Zeit, Portionen, Titel und Schritte werden zuverlässiger erkannt.
+- Zweiter Link im selben Formular: Notiz und Kategorie des ersten Rezepts bleiben nicht mehr hängen. Während des Auslesens sind die Felder gesperrt.
+- Mengen: „10 bis 12 Tomaten“, „2 x 400 g“ und seltene Brüche werden richtig umgerechnet.
+- Kochmodus: keine unsinnigen Timer mehr („10 Minzblätter“), Tastatur bedient nur noch den Kochmodus.
+- Rezepte mit Ä, Ö, Ü richtig einsortiert; beim Verschieben bleibt eine gleichnamige Kategorie erhalten.
+- Teilen legt keine zweite Sammlung „Rezepte“ mehr an; die Suche zeigt Treffer auch in einer leeren Sammlung.
+- Einkaufsliste: Zahncreme und Fischstäbchen in der richtigen Kategorie, neue Kategorien anderer Geräte erscheinen gleich.
+- Schutz vor präparierten Webseiten, die die App lahmlegen konnten.
+
 ## 0.30.58
 - Kalender: Bei Ladefehlern bleiben Termine und Stundenplan stehen; Fehler beim Speichern gehen nicht mehr unter; „+“ schlägt einen Tag im gezeigten Monat vor
 - Termine: „Ganztägig“ an und aus behält die Erinnerung; ausgefallene Serientermine bleiben beim Umstellen ausgefallen; in anderer Zeitzone verschiebt Speichern nichts mehr
