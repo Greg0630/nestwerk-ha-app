@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.30.58
+- Kalender: Bei Ladefehlern bleiben Termine und Stundenplan stehen; Fehler beim Speichern gehen nicht mehr unter; „+“ schlägt einen Tag im gezeigten Monat vor
+- Termine: „Ganztägig“ an und aus behält die Erinnerung; ausgefallene Serientermine bleiben beim Umstellen ausgefallen; in anderer Zeitzone verschiebt Speichern nichts mehr
+- Suche: findet „Café“ auch mit „cafe“ und geht ohne Netz in den gespeicherten Terminen
+- Stundenplan: nach Ferien mit Datum statt nur Wochentag
+- Mitteilungen: Erinnerungen werden bei Netzausfall nachgesendet und kommen nach einem Neustart nicht doppelt; neue Geburtstage aus Google werden gemeldet
+- Import und Kopien: Umlaute und Zeitzonen in .ics-Dateien stimmen, nichts mehr doppelt nach Abbruch; gelöschte Kopien kommen nicht wieder, verlegte Spiele behalten ihre Notiz
+
 ## 0.30.57
 - Listen: Einträge und Abhaken gehen bei Netzabbruch oder Serverstart nicht mehr verloren; „Rückgängig“ gleich nach dem Eintragen löscht oder verdoppelt nichts mehr
 - Listen: Bei zwei gleichen Einträgen trifft Abhaken den richtigen; wer ausgetragen wird, sieht die Liste sofort nicht mehr
