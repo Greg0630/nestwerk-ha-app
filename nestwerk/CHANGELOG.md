@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.30.55
+- Anmeldung: Nach einer neuen PIN oder einem neuen Passwort ist die Sperre sofort aufgehoben; Fehlversuche von Fremden füllen den Speicher nicht mehr
+- Kalender: „Bis“ wandert mit, wenn man bei ganztägigen Terminen „Von“ ändert; „morgen“ im Stundenplan stimmt auch beim Blättern
+- Termine per KI: „70. Geburtstag Oma“ behält die Zahl, „Für wen?“ bleibt beim Anpassen erhalten, Schließen fragt nach
+- Rezepte: Zubereitung von Webseiten wird richtig in Schritte geteilt, neu geteilte Rezepte öffnen sich direkt, „1 Std. 30 Min.“ ist ein Timer
+- Rezepte: Doppelte Zutaten werden zusammengerechnet; was schon auf der Einkaufsliste steht, nennt die Meldung mit der nötigen Menge
+- Listen: Beim Teilen stehen die Mengen dabei; die gewählte Kategorie bleibt beim Umbenennen erhalten
+- „Frag die KI“: Nummerierte Antworten behalten ihre Nummern
+- Mitteilungen öffnen auch nach langer Pause die richtige Seite; abgebrochene Antworten löschen keine gespeicherten Daten mehr
+
 ## 0.30.54
 - Kalender: Mehrtägige Termine mit Uhrzeit stehen an jedem Tag und behalten beim Speichern ihr Ende
 - Kalender: Umstellen auf „ganztägig“ und zurück klappt; verlegt man eine Serie auf einen anderen Wochentag, wandern die Wiederholungen mit
