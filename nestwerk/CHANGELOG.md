@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.30.62
+
+- Nach 10 Minuten Pause (bisher 30) beginnt die App wieder mit der Startseite, auch wenn noch ein Rezept oder ein unveränderter Termin offen war. Kochmodus und angefangene Eingaben bleiben offen.
+- Die installierte Android-App bleibt im Hochformat. Auf dem iPhone lässt sich der Bildschirm weiter drehen.
+- Zoomen mit zwei Fingern zieht ein offenes Fenster oder die Eingabe der Einkaufsliste nicht mehr nach unten.
+- Am PC: Wird das Browserfenster beim Tippen kleiner, gilt das nicht mehr als offene Tastatur.
+- Am PC: Tab bleibt auch im Kochmodus und bei offenem Rezept-Menü im Fenster. Escape schließt ein Rezept auch, wenn gerade ein Link ausgewählt ist.
+- Code der letzten Änderungen vereinfacht.
+
 ## 0.30.61
 
 - Am PC: Im Kalender blättern ←/→ durch die Monate, Escape schließt das Menü. Tab bleibt im offenen Fenster, danach geht es an der alten Stelle weiter.
