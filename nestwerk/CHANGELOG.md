@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.63
+
+- Ist der Server ausgefallen, startet die App mit dem zuletzt gespeicherten Stand statt mit einer Fehlerseite. Änderungen an Listen werden übertragen, sobald er wieder läuft.
+
 ## 0.30.62
 
 - Nach 10 Minuten Pause (bisher 30) beginnt die App wieder mit der Startseite, auch wenn noch ein Rezept oder ein unveränderter Termin offen war. Kochmodus und angefangene Eingaben bleiben offen.
