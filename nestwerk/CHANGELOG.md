@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.66
+
+- Rezepte: Die Suche ist jetzt direkt über die Lupe neben ⋮ erreichbar, auch in einer geöffneten Kategorie.
+- Lange Überschriften werden auf schmalen Handys kleiner statt abgeschnitten.
+
 ## 0.30.65
 
 - Rezepte: Der Reiter zeigt zuerst Kacheln der Kategorien mit Bild und Anzahl, ein Tipp öffnet die passenden Rezepte. „Alle Rezepte“ steht am Ende; über ⋮ → „Kategorien anzeigen“ gibt es weiterhin die einfache Liste.
