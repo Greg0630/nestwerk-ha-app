@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.30.65
+
+- Rezepte: Der Reiter zeigt zuerst Kacheln der Kategorien mit Bild und Anzahl, ein Tipp öffnet die passenden Rezepte. „Alle Rezepte“ steht am Ende; über ⋮ → „Kategorien anzeigen“ gibt es weiterhin die einfache Liste.
+- Neues Rezept in einer geöffneten Kategorie: Sie ist schon ausgewählt.
+- Direkt aus „Teilen“ gespeicherte Rezepte öffnen sich gleich.
+
 ## 0.30.64
 
 - Rezepte: „Bild suchen“ findet ein Foto vom Essen bei Pixabay – sechs Vorschläge, eins antippen. Den Suchbegriff liefert die KI beim Auslesen, sonst gilt der Titel. Dafür in der Konfiguration `pixabay_api_key` eintragen und die App neu starten – siehe Dokumentation.
