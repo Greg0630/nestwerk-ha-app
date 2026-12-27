@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.64
+
+- Rezepte: „Bild suchen“ findet ein Foto vom Essen bei Pixabay – sechs Vorschläge, eins antippen. Den Suchbegriff liefert die KI beim Auslesen, sonst gilt der Titel. Dafür in der Konfiguration `pixabay_api_key` eintragen und die App neu starten – siehe Dokumentation.
+
 ## 0.30.63
 
 - Ist der Server ausgefallen, startet die App mit dem zuletzt gespeicherten Stand statt mit einer Fehlerseite. Änderungen an Listen werden übertragen, sobald er wieder läuft.

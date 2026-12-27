@@ -1,5 +1,5 @@
 name: FamilyBoard
-version: "0.30.63"
+version: "0.30.64"
 slug: nestwerk
 description: Familien-App für Einkaufslisten und Kalender
 arch:
@@ -25,8 +25,10 @@ options:
   google_client_secret: ""
   admin_password_reset: ""
   google_maps_api_key: ""
+  pixabay_api_key: ""
 schema:
   google_client_id: str?
   google_client_secret: password?
   admin_password_reset: password?
   google_maps_api_key: password?
+  pixabay_api_key: password?

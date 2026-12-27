@@ -33,6 +33,15 @@ Beim Termin schlägt das Feld „Ort“ Adressen und Orte aus Google Maps vor.
 
 Ohne Schlüssel bleibt „Ort“ ein normales Textfeld.
 
+## Bildersuche für Rezepte (optional)
+
+Im Rezept sucht „Bild suchen“ ein Foto vom Essen bei Pixabay (kostenlos).
+
+1. Auf https://pixabay.com/api/docs/ anmelden; der Schlüssel steht dort bei `key`.
+2. Hier unter **Konfiguration** bei `pixabay_api_key` eintragen, speichern, App neu starten.
+
+Ohne Schlüssel fehlt der Knopf, eigene Fotos gehen weiterhin.
+
 ## Admin-Passwort vergessen
 
 1. In HA: Einstellungen → Apps → FamilyBoard → Konfiguration.
