@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.67
+
+- Rezepte: Zurück zu den Kacheln geht es jetzt über „← Alle Kategorien“ unter dem Titel statt über den großen Pfeil daneben.
+
 ## 0.30.66
 
 - Rezepte: Die Suche ist jetzt direkt über die Lupe neben ⋮ erreichbar, auch in einer geöffneten Kategorie.
