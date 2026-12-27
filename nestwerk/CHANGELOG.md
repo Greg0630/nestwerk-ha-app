@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.68
+
+- Rezepte: „← Alle Kategorien“ lässt sich leichter treffen – auch ein Tipp auf den Titel führt zurück zu den Kacheln.
+
 ## 0.30.67
 
 - Rezepte: Zurück zu den Kacheln geht es jetzt über „← Alle Kategorien“ unter dem Titel statt über den großen Pfeil daneben.
