@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.30.69
+
+- Neuer Termin: Der Cursor steht gleich im Titel und die Tastatur ist offen.
+
 ## 0.30.68
 
 - Rezepte: „← Alle Kategorien“ lässt sich leichter treffen – auch ein Tipp auf den Titel führt zurück zu den Kacheln.
