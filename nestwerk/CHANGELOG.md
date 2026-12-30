@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.30.70
+
+- Neuer Termin: Das Fenster springt nicht mehr, wenn der Hinweis „Überschneidung“ erscheint, und das ✕ bleibt im Titel.
+- Nach dem Wählen einer Uhrzeit geht die Tastatur nicht mehr ungewollt auf (vor allem iPhone).
+
 ## 0.30.69
 
 - Neuer Termin: Der Cursor steht gleich im Titel und die Tastatur ist offen.
